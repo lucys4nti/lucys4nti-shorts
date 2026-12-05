@@ -1,0 +1,29 @@
+{
+  "name": "insider-shorts-starter",
+  "version": "1.0.0",
+  "description": "Portable 2.5D UI motion-design YouTube Shorts starter template.",
+  "private": true,
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render src/index.ts InsiderShort out/short.mp4",
+    "still": "remotion still src/index.ts InsiderShort out/preview.png --frame=45",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.544",
+    "@remotion/media": "4.0.544",
+    "@remotion/transitions": "4.0.544",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.544"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/web": "0.0.166",
+    "typescript": "5.9.3"
+  }
+}

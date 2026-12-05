@@ -1,0 +1,27 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "lucys4nti-agent-skills",
+  "version": "1.0.0",
+  "description": "Open-source agent skills for automated 2.5D motion-design YouTube Shorts, TTS voiceover sync, and 2-page PDF field guide generation.",
+  "owner": {
+    "name": "LucyS4nti",
+    "url": "https://github.com/lucys4nti"
+  },
+  "plugins": [
+    {
+      "name": "insider-shorts-factory",
+      "description": "End-to-end Remotion + edge-tts + 2-page PDF field guide skill for producing InsiderForce-style tech, AI, and cybersecurity YouTube Shorts.",
+      "author": {
+        "name": "LucyS4nti",
+        "url": "https://www.youtube.com/@LucyS4nti"
+      },
+      "category": "media",
+      "source": "./skills/insider-shorts-factory",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "homepage": "https://github.com/lucys4nti/insider-shorts-skill"
+    }
+  ]
+}
