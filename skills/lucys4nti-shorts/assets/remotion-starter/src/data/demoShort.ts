@@ -1,7 +1,7 @@
 import { ShortConfig } from "../types";
 
 export const DEMO_SHORT: ShortConfig = {
-  id: "InsiderShort",
+  id: "MotionShort",
   fps: 30,
   width: 1080,
   height: 1920,

@@ -1,5 +1,5 @@
 {
-  "name": "insider-shorts-starter",
+  "name": "lucys4nti-shorts-starter",
   "version": "1.0.0",
   "description": "Portable 2.5D UI motion-design YouTube Shorts starter template.",
   "private": true,
@@ -8,8 +8,8 @@
   },
   "scripts": {
     "studio": "remotion studio",
-    "render": "remotion render src/index.ts InsiderShort out/short.mp4",
-    "still": "remotion still src/index.ts InsiderShort out/preview.png --frame=45",
+    "render": "remotion render src/index.ts MotionShort out/short.mp4",
+    "still": "remotion still src/index.ts MotionShort out/preview.png --frame=45",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

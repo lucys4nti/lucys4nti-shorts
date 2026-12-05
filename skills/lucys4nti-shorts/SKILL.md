@@ -1,10 +1,10 @@
 ---
-name: insider-shorts-factory
+name: lucys4nti-shorts
 description: >-
-  End-to-end production workflow for creating high-retention 2.5D UI motion-design YouTube Shorts, Reels, and TikToks (InsiderForce style) using Remotion, edge-tts voiceovers, procedural SFX, and 2-page PDF lead-magnet field guides. Use when the user asks to create short-form tech, AI, or cybersecurity videos, generate kinetic typography Shorts, build a Remotion video template, or package video resources as PDF guides and a GitHub portal.
+  End-to-end production workflow for creating high-retention 2.5D UI motion-design YouTube Shorts, Reels, and TikToks (@LucyS4nti style) using Remotion, edge-tts voiceovers, procedural SFX, and 2-page PDF lead-magnet field guides. Use when the user asks to create short-form tech, AI, or cybersecurity videos, generate kinetic typography Shorts, build a Remotion video template, or package video resources as PDF guides and a GitHub portal.
 ---
 
-# Insider Shorts Factory
+# LucyS4nti Shorts
 
 Produce high-retention **2.5D UI motion-design Shorts** (`1080×1920 @ 30fps`) with synchronized voiceovers, procedural sound effects, and matching **2-page PDF Field Guides**.
 
@@ -35,7 +35,7 @@ npm run typecheck
 - Verify every tool name, GitHub `owner/repo` URL, and CLI command before including it in a Short or PDF guide. Never invent repository paths or stats.
 - Keep cybersecurity and OSINT scripts strictly defensive, educational, and scoped to authorized systems.
 
-### 3. Write Script & Storyboard (InsiderForce Formula)
+### 3. Write Script & Storyboard (High-Retention Formula)
 See [script-formula.md](./references/script-formula.md) and [visual-style-guide.md](./references/visual-style-guide.md):
 - **0.0s Hook:** Open directly on a contrarian or high-utility claim (`hook-device` or `hook-portrait`) with zero polite intro.
 - **Kinetic Typography:** Alternate lowercase `regular` connectors with ALL-CAPS `bold`, `accent`, or dark `pill` keywords.

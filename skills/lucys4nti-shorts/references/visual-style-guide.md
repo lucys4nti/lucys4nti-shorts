@@ -1,4 +1,4 @@
-# Visual & Motion Design System (InsiderForce 2.5D UI Style)
+# Visual & Motion Design System (`@LucyS4nti` 2.5D UI Style)
 
 ## Color & Typography Tokens (`ThemeConfig`)
 - **Canvas background:** `#F7F7F7` with architectural dot/crosshair grid (`#E4E4E7`), soft top/bottom vignette fades, and subtle centered bottom watermark (`rgba(17, 17, 17, 0.16)`).
